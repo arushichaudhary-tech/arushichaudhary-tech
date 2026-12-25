@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Arushi Chaudhary 👋
 
-<!--
-**arushichaudhary-tech/arushichaudhary-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BTech Computer Science Engineering Student
+**Aspiring Software Developer | Tech Enthusiast**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 I am a BTech CSE student.
+- 💻 Interested in Software Development and Technology.
+- 🌱 Currently learning C, Python and Web Development.
+- 🧠 Improving my programming and problem-solving skills.
+- 🚀 Exploring new technologies and building my skills.
+
+## 🛠️ Technical Skills
+
+- **Languages:** C, Python (Learning)
+- **Web Development:** HTML, CSS (Learning)
+- **Tools:** Git, GitHub, VS Code
+- **Operating System:** Linux
+
+## 📚 Currently Learning
+
+- Programming in C
+- Python Programming
+- Web Development
+- Data Structures and Algorithms
+
+## 🎯 My Goals
+
+- Build practical coding projects.
+- Improve problem-solving skills.
+- Learn new programming languages.
+- Contribute to open-source projects.
+
+## 📫 Connect With Me
+
+- GitHub: [Arushi Chaudhary](https://github.com/arushichaudhary-tech)
+
+---
+
+⭐ *Learning, Building and Growing Every Day!*
